@@ -8,5 +8,5 @@ spring:
     config:
       server:
         git:
-          uri: https://github.com/your-username/my-config-repo
+          uri: https://github.com/Rdev2023/config-repo
           default-label: main   # branch name
